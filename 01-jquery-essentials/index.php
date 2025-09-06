@@ -7,9 +7,9 @@
 </head>
 <body>
 
-    <div class="jquery_essentials">#BoraProgramar!</div>
+<div class="jquery_essentials">#BoraProgramar!</div>
 
-    <script src="../js/jquery.js"></script>
-    <script src="script.js"></script>
+<script src="../js/jquery.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
