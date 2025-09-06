@@ -1,6 +1,7 @@
 $(function () {
-    $("div p").css("color", "red");
-    $("article > p").css("color", "blue");
-    $("div + p").css("background", "yellow");
-    $("div ~ p").text("Irmão");
+    $("p:not(.p)").css("font-weight", "bold");
+    $("p:first").css("color", "red");
+    $("p:last").css("color", "red");
+
+    $("p:even").css("background")
 });
